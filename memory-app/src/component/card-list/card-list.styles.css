@@ -1,0 +1,45 @@
+.card-list {
+    width: 90vw;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 15px;
+    max-width: 100%;
+    padding: 0 10px;
+}
+
+/* Small phones (375px - 480px) */
+@media (min-width: 375px) and (max-width: 480px) {
+  .card-list {
+    grid-template-columns: 1fr;
+    grid-gap: 12px;
+  }
+}
+
+/* Larger phones (481px - 768px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .card-list {
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 15px;
+    width: 85vw;
+  }
+}
+
+/* Tablets (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .card-list {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 18px;
+    width: 85vw;
+  }
+}
+
+/* Large desktops (1024px+) */
+@media (min-width: 1024px) {
+  .card-list {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 20px;
+    width: 85vw;
+    max-width: 1400px;
+  }
+}

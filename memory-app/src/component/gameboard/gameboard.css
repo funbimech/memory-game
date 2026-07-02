@@ -1,0 +1,17 @@
+.game-board {
+  width: 100%;
+  padding: 0 12px 32px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .game-board {
+    padding: 0 24px 36px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .game-board {
+    padding: 0 40px 40px;
+  }
+}

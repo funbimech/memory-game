@@ -1,0 +1,30 @@
+.card-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #95dada;
+   -moz-osx-font-smoothing: grayscale;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    transition: transform 0.25s ease-out;
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 15px;
+    cursor: pointer;
+}
+.card-container:hover {
+    transform: scale(1.05);
+}
+
+/* Tablets and larger (768px+) */
+@media (min-width: 768px) {
+  .card-container {
+    padding: 20px;
+  }
+}
+
+/* Large desktops (1024px+) */
+@media (min-width: 1024px) {
+  .card-container {
+    padding: 25px;
+  }
+}
